@@ -1,0 +1,33 @@
+Tomato/
+│
+├── Main.py                    # Composition root and entry point
+├── TomatoApp.py                # Facade class (main orchestrator)
+│
+├── models/
+│   ├── MenuItem.py
+│   ├── Restaurant.py
+│   ├── User.py
+│   ├── Cart.py
+│   ├── Order.py                # Abstract Order
+│   ├── DeliveryOrder.py
+│   ├── PickupOrder.py
+│
+├── managers/
+│   ├── RestaurantManager.py
+│   ├── OrderManager.py
+│
+├── strategies/
+│   ├── PaymentStrategy.py      # Base class
+│   ├── CreditCardPaymentStrategy.py
+│   ├── UpiPaymentStrategy.py
+│
+├── factories/
+│   ├── OrderFactory.py         # Abstract factory
+│   ├── NowOrderFactory.py
+│   ├── ScheduledOrderFactory.py
+│
+├── services/
+│   └── NotificationService.py
+│
+├── utils/
+│   └── TimeUtils.py
